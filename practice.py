@@ -1,1 +1,2 @@
 print("I am learning how to connect local git to global github")
+print("now adding some extra text form global(github) and pull to local git (power shall)")
